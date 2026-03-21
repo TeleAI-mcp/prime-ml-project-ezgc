@@ -1,2 +1,3 @@
-# prime-ml-project-ezgc
-Automated issue comment bot repository
+# Prime Ml Project Ezgc
+
+Automated issue comment bot repository.
